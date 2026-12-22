@@ -11,9 +11,20 @@
 body{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
 header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e5ebf5;z-index:10}
-nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
-.logo{font-weight:800}
-nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:15px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px}
+.logo{font-weight:800;white-space:nowrap}
+.menu{display:flex;gap:18px;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font-size:15px}
+@media(max-width:640px){
+  nav{flex-direction:column;align-items:flex-start;gap:8px;padding:12px 0}
+  .menu{gap:14px;overflow-x:auto;max-width:100%}
+  nav a{font-size:14px}
+  .hero{padding:44px 0 32px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{padding:16px}
+  .stat b{font-size:26px}
+  .btn{padding:11px 16px;margin:0 8px 10px 0}
+}
 .hero{padding:72px 0 48px}
 .hero h1{font-size:clamp(30px,6vw,48px);line-height:1.25;letter-spacing:-.02em}
 .hero p{margin:20px 0 28px;font-size:18px;color:var(--muted);max-width:680px}
@@ -49,7 +60,7 @@ footer p{color:var(--muted);margin-top:14px;font-size:14px}
 <body>
 <header><div class="wrap"><nav>
 <div class="logo">포트폴리오 · 임제민</div>
-<div><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+<div class="menu"><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
 </nav></div></header>
 
 <div class="wrap">
